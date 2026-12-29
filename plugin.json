@@ -4,7 +4,7 @@
   "name": "Composable CLI",
   "version": "0.4.9",
   "description": "Dynamic agent command composition engine with pipeline registration, versioning, and execution.",
-  "author": "Total Recall contributors",
+  "author": "Present contributors",
   "license": "MIT",
   "branding": {
     "name": "CmdSmith",
@@ -635,7 +635,7 @@
     {
       "id": "composable-cli",
       "path": "./skills/composable-cli/SKILL.md",
-      "description": "Total Recall composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces."
+      "description": "Present composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces."
     }
   ],
   "ui": {

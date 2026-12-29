@@ -1,16 +1,16 @@
 ---
 name: composable-cli
-description: "Total Recall composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces."
+description: "Present composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces."
 version: 0.4.9
 ---
 
 # Composable CLI
 
-Total Recall composable CLI plugin: create, compose, register, test and safely run custom verbs.
+Present composable CLI plugin: create, compose, register, test and safely run custom verbs.
 
 ## Usage
 
-This skill is provided by the `composable-cli` Total Recall capability plugin.
+This skill is provided by the `composable-cli` Present capability plugin.
 
 ### Composable CLI
 ```bash
@@ -47,7 +47,7 @@ An app's CLI is built with Composable CLI, never as a hand-rolled script. Declar
 
 `total-recall composable-cli list --json` includes the source file for each match. `total-recall command list --json` returns one row per effective command with its shadowed scopes. Native command failures send diagnostics to stderr even when `--json` is set.
 
-The plugin checks local store entries, released entries, and legacy folders within each scope. Preview imports with `migrate --dry-run`. Keep legacy folders until Total Recall core dispatch and compiled catalogs support the store. `release` builds the local bundle and `sync` verifies its hashes before replacing the read-only copy for the selected node.
+The plugin checks local store entries, released entries, and legacy folders within each scope. Preview imports with `migrate --dry-run`. Keep legacy folders until Present core dispatch and compiled catalogs support the store. `release` builds the local bundle and `sync` verifies its hashes before replacing the read-only copy for the selected node.
 
 ### v2 Command Contract
 Commands export `meta` and a default function:

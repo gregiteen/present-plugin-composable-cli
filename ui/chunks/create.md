@@ -25,7 +25,7 @@ code{font-family:var(--typography-code-font-family)}
 <p><span data-design-component="risk-badge">write</span> Writes a new command file and its registry record, then refreshes the command inventories in the instruction files.</p>
 <p>Run <code>total-recall composable-cli create &lt;name&gt; "&lt;code&gt;" --description "…" --risk read</code>. It confirms in plain text.</p>
 <dl data-design-component="field-list">
-<dt>&lt;name&gt;</dt><dd>Lowercase kebab case, 1 to 64 characters. Built-in Total Recall names are refused.</dd>
+<dt>&lt;name&gt;</dt><dd>Lowercase kebab case, 1 to 64 characters. Built-in Present names are refused.</dd>
 <dt>--risk</dt><dd><code>read</code>, <code>write</code>, <code>money</code>, <code>dns-cert</code>, <code>production-deploy</code> or <code>secret-revoke</code>. Defaults to <code>write</code>.</dd>
 <dt>--global, --group &lt;id&gt;</dt><dd>Store it machine-wide or for one project group instead of this project.</dd>
 <dt>--from-plugin &lt;dir&gt;</dt><dd>Wrap a command declared in a plugin's manifest instead of inline code.</dd>

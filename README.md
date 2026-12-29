@@ -1,10 +1,10 @@
 # tr-plugin-composable-cli
 
-Total Recall composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces.
+Present composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces.
 
 ## Quick start
 
-Run these commands with the installed Total Recall CLI. Inspect available operations before composing or running a saved command.
+Run these commands with the installed Present CLI. Inspect available operations before composing or running a saved command.
 
 ### First workflow
 
@@ -58,7 +58,7 @@ Commands of class `money`, `dns-cert`, `production-deploy`, or `secret-revoke` r
 ### Registry
 The command store is `<global agent directory>/skills/total-recall/plugin-state/composable-cli/commands/`. Each command has a sibling `cli_command` SSSS document (`<name>.md`) with its project or group, risk, version, and optional node targets. Add a repeatable `--node <id>` when creating or updating a command. Without node targets, the command is eligible everywhere. Tests, history, background reports and SSSS state live in the store.
 
-Project commands match the Git origin, then the `package.json` repository, then the Total Recall project ID, then the project's canonical path. A deployed package can match commands from its Git checkout through the repository field. Background reports live in the command owner's `reports/` directory.
+Project commands match the Git origin, then the `package.json` repository, then the Present project ID, then the project's canonical path. A deployed package can match commands from its Git checkout through the repository field. Background reports live in the command owner's `reports/` directory.
 
 Set the plugin's `homeNode` configuration to the home node ID. Registrations on other nodes remain locally available and carry `released: false`.
 
@@ -71,7 +71,7 @@ Within each scope the plugin resolves local store entries first, followed by rel
 
 ## Install
 
-Into a Total Recall brain: `total-recall plugin install <git url of this repo>`.
+Into a Present brain: `total-recall plugin install <git url of this repo>`.
 
 ## Tests
 
@@ -85,9 +85,9 @@ Existing test files cover: CRUD operations, shadow detection, risk gate, native-
 
 The [Composable CLI project index](docs/projects/README.md) lists the active master and its archives. The current rollback code recomputes the restored source digest. The master tracks installed lifecycle, scope and effect verification, and CmdSmith Home acceptance.
 
-## Install in Total Recall
+## Install in Present
 
-Install with `total-recall plugin install <git URL of this repository>`. The manifest declares Total Recall commands and does not declare an independent application brick.
+Install with `total-recall plugin install <git URL of this repository>`. The manifest declares Present commands and does not declare an independent application brick.
 
 `composable-cli test-path <name> --json` locates a test in the selected scope. `composable-cli test <name> --json` executes the test in a bounded Node subprocess and returns its exit status and output. Tests are executable code. `composable-cli promote <name> --to-plugin <dir>` registers a digest-matching inline read or write command in the target manifest. Gated commands require a destination integration that preserves their confirmation boundary.
 

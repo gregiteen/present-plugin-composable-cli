@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: CmdSmith
-description: Pipeline Forge for composed Total Recall commands. Calm deep-teal workbench, cyan forge mark, risk read at a glance.
+description: Pipeline Forge for composed Present commands. Calm deep-teal workbench, cyan forge mark, risk read at a glance.
 colors:
   primary: "#0891b2"
   primary-strong: "#06b6d4"
