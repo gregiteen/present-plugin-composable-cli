@@ -21,6 +21,9 @@ npx total-recall composable-cli show <name> [--json]
 npx total-recall composable-cli history <name>
 npx total-recall composable-cli upgrade <name>
 npx total-recall composable-cli promote <name> --to-plugin <dir>
+npx total-recall composable-cli remove <name>  # Remove a registered command
+npx total-recall composable-cli test-path <path>  # Run test verification against a command script path
+npx total-recall composable-cli library [--json]  # Inspect the registered composable command library
 npx total-recall composable-cli mesh-sync [--nodes <ip1,ip2>] [--no-index] [--json]
 ```
 
