@@ -1,7 +1,7 @@
 ---
 name: composable-cli
 description: "Present composable CLI plugin: create, compose, register, test and safely run custom verbs; every command listed in the instruction surfaces."
-version: 0.4.9
+version: 0.4.11
 ---
 
 # Composable CLI
