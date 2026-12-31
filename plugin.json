@@ -10,7 +10,8 @@
     "name": "CmdSmith",
     "color": "#0891b2",
     "badge": "Pipeline Forge",
-    "font": "space-grotesk"
+    "font": "space-grotesk",
+    "logo": "ui/logo.svg"
   },
   "secrets": [],
   "configuration": {
