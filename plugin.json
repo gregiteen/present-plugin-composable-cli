@@ -49,6 +49,20 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Show which Composable CLI subcommands are implemented.",
+        "returns": {
+          "ok": "boolean",
+          "status": "composable-cli readiness and capability state",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli status --json"
+        ],
+        "next_commands": [
+          "present composable-cli read --json",
+          "present composable-cli list --json"
         ]
       },
       {
@@ -118,6 +132,19 @@
             "label": "Test source body (or a full node:test module) written to <name>.test.mjs so `composable-cli test <name>` runs it",
             "type": "string"
           }
+        ],
+        "when_to_use": "Create a new custom CLI command.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli create",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli create --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -150,6 +177,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Show the source of a composed command.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli read",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli read --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -207,6 +247,19 @@
             "label": "Test source body (or a full node:test module) written to <name>.test.mjs so `composable-cli test <name>` runs it",
             "type": "string"
           }
+        ],
+        "when_to_use": "Update an existing custom command.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli update",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli update --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -239,6 +292,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Delete a composed command.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli remove",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli remove --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -264,6 +330,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "List composed commands in the selected scope.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli list",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli list --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -296,6 +375,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Show a composed command's metadata and source.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli show",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli show --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -328,6 +420,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Show version history of a composed command.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli history",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli history --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -367,6 +472,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Roll a composed command back to a previous version.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli rollback",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli rollback --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -400,6 +518,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Run a composed command's test and return its outcome.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli test",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli test --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -432,6 +563,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Locate a composed command's test file without running it.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli test-path",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli test-path --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -470,6 +614,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Promote a composed command into a plugin directory as an owned operation.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli promote",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli promote --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -496,6 +653,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Import legacy commands into the command store.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli migrate",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli migrate --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -516,6 +686,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Move prior project registrations to the current project identity.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli rekey",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli rekey --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -529,6 +712,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Build a local SHA-256 command bundle.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli release",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli release --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -573,6 +769,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Verify a command bundle and install the targeted read-only commands.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli sync",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli sync --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -598,6 +807,19 @@
             "type": "boolean",
             "label": "Output JSON"
           }
+        ],
+        "when_to_use": "Release, verify, and sync the canonical command bundle across online mesh peers and refresh semantic CLI indexes.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli mesh-sync",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present composable-cli mesh-sync --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       },
       {
@@ -613,6 +835,19 @@
             "flag": "--plugin",
             "required": false
           }
+        ],
+        "when_to_use": "Discover installed plugin operations and scoped composed commands without execution.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for composable-cli library",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present composable-cli library --json"
+        ],
+        "next_commands": [
+          "present composable-cli status --json"
         ]
       }
     ]
